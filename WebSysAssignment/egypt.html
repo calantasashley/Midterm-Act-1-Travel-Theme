@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Egypt - World Wonders Travel</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function toggleHotels(id) {
+      var hotels = document.getElementById(id);
+      hotels.style.display = (hotels.style.display === "none") ? "block" : "none";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Egypt</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="countries.html">Countries</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="tips.html">Travel Tips</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Famous Wonders of Egypt</h2>
+
+    <div class="wonder">
+      <img src="giza.jpg" width="200" alt="Pyramids of Giza">
+      <h3>Pyramids of Giza</h3>
+      <p>The last remaining wonder of the ancient world, built over 4,500 years ago.</p>
+      <button onclick="toggleHotels('giza-hotels')">More Info</button>
+      <div id="giza-hotels" style="display:none;">
+        <p><b>Nearest Hotels:</b></p>
+        <ul>
+          <li>Pyramid View Hotel - 1 km - ⭐⭐⭐⭐</li>
+          <li>Desert Oasis Inn - 2 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="sphinx.webp" width="200" alt="Great Sphinx">
+      <h3>The Great Sphinx</h3>
+      <p>A colossal limestone statue with the body of a lion and the head of a pharaoh.</p>
+      <button onclick="toggleHotels('sphinx-hotels')">More Info</button>
+      <div id="sphinx-hotels" style="display:none;">
+        <ul>
+          <li>Sphinx Plaza Hotel - 0.8 km - ⭐⭐⭐⭐</li>
+          <li>Camel Riders Inn - 1.5 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="karnak.webp" width="200" alt="Karnak Temple">
+      <h3>Karnak Temple</h3>
+      <p>One of the largest ancient temple complexes in Luxor, dedicated to the god Amun.</p>
+      <button onclick="toggleHotels('karnak-hotels')">More Info</button>
+      <div id="karnak-hotels" style="display:none;">
+        <ul>
+          <li>Luxor Palace Hotel - 0.6 km - ⭐⭐⭐⭐</li>
+          <li>Temple View Guesthouse - 1 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+ <p>Created by Calantas, Ashley | BSIT | IT3G </p>
+  </footer>
+</body>
+</html>

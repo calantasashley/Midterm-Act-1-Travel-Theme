@@ -1,0 +1,99 @@
+/* General Page Styling */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 25px 15px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #bbbbbb;
+  margin: 0 12px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* Main Section */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* Grid Layout for Tips */
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px;   /* keeps content centered, no deadspace */
+  margin: 0 auto;
+}
+
+/* Individual Tip Card */
+.tip-card {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+}
+
+.tip-card h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+.tip-card p {
+  margin: 0;
+  line-height: 1.6;
+  color: #cccccc;
+  text-align: justify;   /* ✅ justify applied */
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #777;
+  text-align: center;
+  padding: 18px;
+  border-top: 1px solid #2a2a2a;
+  font-size: 14px;
+}

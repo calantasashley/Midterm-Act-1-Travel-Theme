@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Japan - World Wonders Travel</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function toggleHotels(id) {
+      var hotels = document.getElementById(id);
+      hotels.style.display = (hotels.style.display === "none") ? "block" : "none";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Japan</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="countries.html">Countries</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="tips.html">Travel Tips</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Famous Wonders of Japan</h2>
+
+    <div class="wonder">
+      <img src="fuji.jpg" width="200" alt="Mount Fuji">
+      <h3>Mount Fuji</h3>
+      <p>The highest mountain in Japan, an iconic symbol of beauty and culture.</p>
+      <button onclick="toggleHotels('fuji-hotels')">More Info</button>
+      <div id="fuji-hotels" style="display:none;">
+        <p><b>Nearest Hotels:</b></p>
+        <ul>
+          <li>Fuji View Hotel - 2 km - ⭐⭐⭐⭐</li>
+          <li>Kawaguchi Inn - 3 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="kinkakuji.png" width="200" alt="Kinkaku-ji Temple">
+      <h3>Kinkaku-ji (Golden Pavilion)</h3>
+      <p>A stunning Zen Buddhist temple in Kyoto, covered in gold leaf.</p>
+      <button onclick="toggleHotels('kyoto-hotels')">More Info</button>
+      <div id="kyoto-hotels" style="display:none;">
+        <ul>
+          <li>Kyoto Royal Hotel - 1 km - ⭐⭐⭐⭐</li>
+          <li>Zen Garden Inn - 1.5 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="tokyo.webp" width="200" alt="Tokyo Tower">
+      <h3>Tokyo Tower</h3>
+      <p>An iconic red and white communications tower offering panoramic city views.</p>
+      <button onclick="toggleHotels('tokyo-hotels')">More Info</button>
+      <div id="tokyo-hotels" style="display:none;">
+        <ul>
+          <li>Tokyo Central Hotel - 0.5 km - ⭐⭐⭐⭐</li>
+          <li>Tower View Inn - 0.9 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+ <p>Created by Calantas, Ashley | BSIT | IT3G </p>
+  </footer>
+</body>
+</html>

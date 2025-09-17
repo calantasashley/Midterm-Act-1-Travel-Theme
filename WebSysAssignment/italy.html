@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Italy - World Wonders Travel</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function toggleHotels(id) {
+      var hotels = document.getElementById(id);
+      hotels.style.display = (hotels.style.display === "none") ? "block" : "none";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Italy</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="countries.html">Countries</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="tips.html">Travel Tips</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Famous Wonders of Italy</h2>
+
+    <div class="wonder">
+      <img src="italycolosseum.jpg" width="200">
+      <h3>Colosseum</h3>
+      <p>An ancient amphitheater in Rome, famous for gladiator battles and Roman history.</p>
+      <button onclick="toggleHotels('colosseum-hotels')">More Info</button>
+      <div id="colosseum-hotels" style="display:none;">
+        <p><b>Nearest Hotels:</b></p>
+        <ul>
+          <li>Hotel Roma - 0.5 km - ⭐⭐⭐⭐</li>
+          <li>Colosseo Suites - 0.8 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="pisa.jpg" width="200">
+      <h3>Leaning Tower of Pisa</h3>
+      <p>A world-famous tilted tower in Pisa, known for its unique architecture.</p>
+      <button onclick="toggleHotels('pisa-hotels')">More Info</button>
+      <div id="pisa-hotels" style="display:none;">
+        <ul>
+          <li>Hotel Pisa - 0.3 km - ⭐⭐⭐⭐</li>
+          <li>Torre View Inn - 0.6 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="venice.webp" width="200">
+      <h3>Grand Canal, Venice</h3>
+      <p>The heart of Venice, with stunning waterways and gondolas.</p>
+      <button onclick="toggleHotels('venice-hotels')">More Info</button>
+      <div id="venice-hotels" style="display:none;">
+        <ul>
+          <li>Venice Palace Hotel - 0.4 km - ⭐⭐⭐⭐</li>
+          <li>Canal View Suites - 0.7 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+ <p>Created by Calantas, Ashley | BSIT | IT3G </p>
+  </footer>
+</body>
+</html>

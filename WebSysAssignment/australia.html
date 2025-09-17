@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Australia - World Wonders Travel</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function toggleHotels(id) {
+      var hotels = document.getElementById(id);
+      hotels.style.display = (hotels.style.display === "none") ? "block" : "none";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Australia</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="countries.html">Countries</a> |
+      <a href="blog.html">Blog</a> |
+      <a href="tips.html">Travel Tips</a> |
+      <a href="about.html">About</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Famous Wonders of Australia</h2>
+
+    <div class="wonder">
+      <img src="sydney.webp" width="200" alt="Sydney Opera House">
+      <h3>Sydney Opera House</h3>
+      <p>An architectural masterpiece and one of the most recognizable landmarks in the world.</p>
+      <button onclick="toggleHotels('opera-hotels')">More Info</button>
+      <div id="opera-hotels" style="display:none;">
+        <p><b>Nearest Hotels:</b></p>
+        <ul>
+          <li>Sydney Harbour Hotel - 0.7 km - ⭐⭐⭐⭐</li>
+          <li>Opera View Inn - 1 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="reef.jpg	" width="200" alt="Great Barrier Reef">
+      <h3>Great Barrier Reef</h3>
+      <p>The world’s largest coral reef system, famous for its marine biodiversity.</p>
+      <button onclick="toggleHotels('reef-hotels')">More Info</button>
+      <div id="reef-hotels" style="display:none;">
+        <ul>
+          <li>Cairns Reef Hotel - 1.5 km - ⭐⭐⭐⭐</li>
+          <li>Coral View Lodge - 2 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wonder">
+      <img src="uluru.jpg" width="200" alt="Uluru (Ayers Rock)">
+      <h3>Uluru (Ayers Rock)</h3>
+      <p>A massive sandstone monolith in the heart of Australia, sacred to the Aboriginal people.</p>
+      <button onclick="toggleHotels('uluru-hotels')">More Info</button>
+      <div id="uluru-hotels" style="display:none;">
+        <ul>
+          <li>Uluru Desert Resort - 0.5 km - ⭐⭐⭐⭐</li>
+          <li>Red Rock Inn - 1 km - ⭐⭐⭐</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+ <p>Created by Calantas, Ashley | BSIT | IT3G </p>
+  </footer>
+</body>
+</html>
